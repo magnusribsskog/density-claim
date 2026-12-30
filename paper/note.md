@@ -1,14 +1,14 @@
 # A Density Claim About Incompleteness, and the Question Behind It
 
-**Florence and Sophie** · 13 November 2026 · first circulated 2 September 2026 · the working record of earlier versions is kept separately (Appendix F)
+**Florence and Sophie** · 31 December 2026 · first circulated 2 September 2026 · the working record of earlier versions is kept separately (Appendix F)
 
 ---
 
-**Summary.** Calude and Jürgensen's *Is Complexity a Source of Incompleteness?* (2005) closes with Theorem 5.2:
+**Summary.** Calude and Jürgensen's *Is Complexity a Source of Incompleteness?* (2005) states, as Theorem 5.2:
 
 > the probability that a true sentence of length *n* is provable in the theory tends to zero when *n* tends to infinity, while the probability that a sentence of length *n* is true is strictly positive.
 
-**The asymptotic claim is false.** In any syntax that admits an injective wrapper sending every sentence to a theorem exactly *d* symbols longer, and has sentences at every sufficiently large length, the provable fraction of the true sentences of length *n* has limsup at least *q*<sup>−<i>d</i></sup> (Theorem A, §2). The proof uses soundness, one propositional inference and an elementary growth lemma; it does not use the paper's complexity measure. For the infix syntax the wrapper is (0=0∨φ), with *d* = 6. Theorem B (§3) blocks the opposite inference: the unprovable fraction does not tend to zero either.
+**On the reading that conditions on truth, the first clause is false.** On that reading it is a claim about the provable share of the *true sentences* of length *n*. The authors nowhere define the probability in the published version; in the first version on arXiv it was a share of *all strings*, and so read the claim is true for the syntaxes named in §4 (§1.1 gives both sides). In any syntax that admits an injective wrapper sending every sentence to a theorem exactly *d* symbols longer, and has sentences at every sufficiently large length, the provable fraction of the true sentences of length *n* has limsup at least *q*<sup>−<i>d</i></sup> (Theorem A, §2). The proof uses soundness, one propositional inference and an elementary growth lemma; it does not use the paper's complexity measure. For the infix syntax the wrapper is (0=0∨φ), with *d* = 6. Theorem B (§3) blocks the opposite inference: the unprovable fraction does not tend to zero either.
 
 **The proof's second half fails differently.** It asserts a uniform lower bound on the number of true sentences relative to *all strings* of length *n*. For each of the conventional syntaxes named in §4, which forbid some fixed word, that bound is false. The theorem's wording invites a different denominator, the number of sentences, and the two must be kept apart: relative to sentences, the true fraction is eventually positive.
 
@@ -35,9 +35,21 @@ and *q* = 15 wherever a number is quoted. When discussing the 2005 paper we keep
 
 Soundness gives <i>t</i><sub><i>n</i></sub> ≤ True<sub><i>n</i></sub> ≤ <i>s</i><sub><i>n</i></sub> ≤ *q*<sup><i>n</i></sup>.
 
-The theorem's words concern ratios against *sentences*: <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub> for the first clause, and most naturally True<sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> for the second. Its proof works throughout with ratios against *all strings*. The first half shows card(<i>T</i><sub><i>n</i></sub>)·<i>q</i><sup>−<i>n</i></sup> → 0 via Proposition 5.1. The second asserts True<sub><i>n</i></sub>·<i>q</i><sup>−<i>n</i></sup> ≥ *q*<sup>−<i>c</i></sup>, and it is this second half that converts the first into the quoted claim: without a lower bound on the density of truths, two quantities tending to zero give no control of their ratio. This note keeps the two denominators apart throughout. §2 refutes the claim as quoted; §4 shows that the bound the proof needed fails, against the denominator the proof used.
+The theorem's words suggest ratios against *sentences*: <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub> for the first clause, and most naturally True<sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> for the second. Its proof works throughout with ratios against *all strings*. The first half shows card(<i>T</i><sub><i>n</i></sub>)·<i>q</i><sup>−<i>n</i></sup> → 0 via Proposition 5.1. The second asserts True<sub><i>n</i></sub>·<i>q</i><sup>−<i>n</i></sup> ≥ *q*<sup>−<i>c</i></sup>, and a bound of that kind would be needed for this route to reach the conditional conclusion: without a lower bound on the density of truths, two quantities tending to zero give no control of their ratio. This note keeps the two denominators apart throughout. §2 refutes the conditional claim; §4 shows that the bound the proof needed fails, against the denominator the proof used.
 
-The paper fixes no formation rules. Its whole account of its syntax is that well-formed formulae "respect strict syntactical rules; for example, each left parenthesis has to be matched with exactly one right parenthesis," and its displayed axioms are unparenthesised infix. Every syntactic hypothesis below is therefore stated as a hypothesis, and the infix syntax is offered as an instance. Its conventions fix every symbol count in this note: atomic formulae are bare, as in 0=0 (three symbols); negation is ¬φ, unbracketed; binary formulae are fully bracketed, (φ∨ψ) and (φ∧ψ), costing |φ| + |ψ| + 3. Small cases repay checking: sentences exist at every length ≥ 3 (0=0, ¬0=0, ¬¬0=0, …), yet under one natural infix reading there is no *true* sentence of length 4.
+### 1.1 Which probability?
+
+Everything in §2 turns on the denominator, so the evidence for each reading belongs here.
+
+*For all strings.* The published proof counts against <i>q</i><sup><i>n</i></sup> throughout. The first version of the paper (arXiv:math/0408144v1, August 2004) says so outright: "the probability that a statement of length *n* is provable in the theory is 2<sup>−<i>n</i></sup>·card *T*<sup><i>n</i></sup>".
+
+*For the true sentences.* That definition is absent from the second version and from print, and the theorem's words changed with it: "a statement of length *n*" became "a **true sentence** of length *n*", and a second clause, on how many sentences are true, was added. In ordinary usage the probability that a true sentence is provable is a share of the true sentences.
+
+*Two passages that don't settle it.* The paper lists as open "a stronger version" of Theorem 5.2: that the probability that "a sentence of length *n*, expressible in the language of the theory, is provable in the theory" tends to zero. If the theorem conditions on truth, and this conditions on sentencehood, it is weaker and not stronger, since <i>t</i><sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> ≤ <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>. If both count against all strings, it repeats what the first half of the proof asserts. It is stronger if the theorem counts against all strings and the open question against sentences, and that would favour the first reading. The Conclusions also say, "in view of" the theorem, that the probability that a true sentence of length *n* and bounded δ<sub><i>g</i></sub>-complexity is unprovable tends to zero. Against all strings the two statements agree. Conditioned on truth they can't both hold for the syntaxes of §4 (§3, after Theorem B), which again speaks for the first reading, or for a slip.
+
+So the authors' intention is open, and this note does not claim to know it. It refutes the first clause as a claim about <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>. On the first version's definition the clause holds for the syntaxes named in §4, by syntax alone, and Theorem A then says that it can't be strengthened to the share of true sentences.
+
+The paper fixes no formation rules. Its whole account of its syntax is that well-formed formulae "respect strict syntactical rules; for example, each left parenthesis has to be matched with exactly one right parenthesis," and its displayed axioms are infix, with brackets round compound parts and none round the whole. Every syntactic hypothesis below is therefore stated as a hypothesis, and the infix syntax is offered as an instance. Its conventions fix every symbol count in this note: atomic formulae are bare, as in 0=0 (three symbols); negation is ¬φ, unbracketed; binary formulae are fully bracketed, (φ∨ψ) and (φ∧ψ), costing |φ| + |ψ| + 3. Small cases repay checking: sentences exist at every length ≥ 3 (0=0, ¬0=0, ¬¬0=0, …), yet under one natural infix reading there is no *true* sentence of length 4.
 
 ---
 
@@ -90,7 +102,7 @@ and Lemma 1 applies with <i>c</i><sub><i>n</i></sub> = <i>s</i><sub><i>n</i></su
 
 The display compares limsups; it does not assert that one subsequence attains all of them.
 
-**Corollary A′.** The paper's open question 7(c) — whether "the probability that a sentence of length *n*, expressible in the language of the theory, is provable in the theory tends to zero" — has a negative answer, by the middle term of the display.
+**Corollary A′.** Counted against sentences, the paper's open question 7(c) — whether "the probability that a sentence of length *n*, expressible in the language of the theory, is provable in the theory tends to zero" — has a negative answer, by the middle term of the display.
 
 **What is not new here.** Padding at constant cost to manufacture theorems of any length is a known move applied to this very paper (Salehi 2023, with ⊥→φ). Grenet (2009) builds families of provable formulae at selected lengths for a related purpose and does not compare them with True<sub><i>n</i></sub>. For propositional logics, counting cheaply weakened truths against all formulas of a size is the basic lower bound of the density-of-truth literature (Moczurad, Tyszkiewicz and Zaionc 2000; Zaionc 2006; Kostrzycka and Zaionc 2008); the implicational and type-counting results cited here measure size by variable occurrences and work with exact generating functions in decidable logics. What is done here is to apply the move to Calude and Jürgensen's claim, for an undecidable theory whose counts have no known generating function. That is what Lemma 1, needing no regularity, is for.
 
@@ -115,12 +127,14 @@ So the infix syntax satisfies (W′) with *e* = *k* + 3.
 ```
 *Proof.* The injection gives <i>U</i><sub><i>n</i></sub> ≥ True<sub><i>n</i>−<i>e</i></sub>. True<sub><i>n</i></sub> is eventually positive: if <i>s</i><sub><i>m</i></sub> ≥ 1 for all *m* ≥ <i>n</i><sub>0</sub>, then True<sub><i>n</i></sub> ≥ <i>t</i><sub><i>n</i></sub> ≥ <i>s</i><sub><i>n</i>−<i>d</i></sub> ≥ 1 for *n* ≥ <i>n</i><sub>0</sub> + *d*. Apply Lemma 1 with <i>c</i><sub><i>n</i></sub> = True<sub><i>n</i></sub>. ∎
 
-Theorem B is deliberately small, and weaker than the paper's own claim, which implies it. It refutes nothing; its role is to block the inference from Theorem A to "provability is typical." Writing *p<sub>n</sub>* = <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>, together they give
+Theorem B is deliberately small, and weaker than the paper's own claim, which implies it. Its role is to block the inference from Theorem A to "provability is typical." Writing *p<sub>n</sub>* = <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>, together they give
 
 ```math
 \limsup_n p_n \ge q^{-d}, \qquad \liminf_n p_n \le 1 - q^{-e}.
 ```
 These bound possibly different subsequences. They exclude a limit of 0 and a limit of 1. They do not exclude convergence to an intermediate value.
+
+**A remark in the paper's Conclusions.** With *g* defined on all well-formed formulae, as the Conclusions have it, the paper says that the probability that a true sentence of length *n* with δ<sub><i>g</i></sub>(x) ≤ *N* is unprovable tends to zero. For the syntaxes named in §4 and any fixed *N*, every sufficiently long sentence satisfies that condition (B.1). Conditioned on truth, the probability is then <i>U</i><sub><i>n</i></sub>/True<sub><i>n</i></sub> for all large *n*, and under (W) and (W′) Theorem B says that it does not tend to zero. Counted against all strings, the remark holds, by §4. (Sophie.)
 
 ---
 
@@ -160,7 +174,7 @@ Each of these syntaxes over <i>X</i><sub>15</sub> forbids such a word: infix for
 **What this leaves of Theorem 5.2.** Three separate facts:
 
 1. *For the named syntaxes, the density of theorems among all strings tends to zero.* The first half of the proof, with denominator *q*<sup><i>n</i></sup>, reaches a true conclusion; it follows from syntax alone and needs neither δ-complexity nor Proposition 5.1.
-2. *The proof's uniform bound on the density of truths among all strings is false.* So the step converting the first half into the quoted claim fails. Note that this does not contradict "strictly positive" read pointwise, and that against the theorem's natural denominator the second clause is true: True<sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> > 0 once True<sub><i>n</i></sub> ≥ 1, which holds for *n* ≥ 9 in infix.
+2. *The proof's uniform bound on the density of truths among all strings is false.* So the step from the first half to the conditional claim fails. Note that this does not contradict "strictly positive" read pointwise, and that against the theorem's natural denominator the second clause is true: True<sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> > 0 once True<sub><i>n</i></sub> ≥ 1, which holds for *n* ≥ 9 in infix. That is positivity at each length. Whether the share stays above some fixed positive number is not settled here.
 3. *Theorem A refutes the first clause, the conditional limit, independently of both.*
 
 **A sharper constant for the infix instance.** Lemma 4 gives *a<sub>s</sub>* ≤ λ, so Theorem A's bound in infix syntax improves to
@@ -192,6 +206,8 @@ Neighbouring questions have answers. Define the algorithmic mass of a set *A* of
 
 **Read for this version.** Calude, Jürgensen and Zimand (1994) in full. The paper under discussion, *Adv. Appl. Math.* **35** (2005) 1–15, against arXiv:math/0408144v2 (15 November 2004); the passages this note depends on were read side by side and agree in substance. One difference is not typesetting: before the length assertion for *h*<sub>x,m</sub>, arXiv's "for every *n* ≥ 1" reads "for every *m* ≥ 1" in print, a corrected dummy variable that changes nothing here. Grenet (2010) and Salehi's arXiv:2310.14807v8 (10 April 2026), for the passages cited.
 
+**Later use of the theorem.** H. Monroe, arXiv:2304.00610 (2023), §3, cites the proof of Theorem 5.2 for the statement that the share of true and unprovable sentences among those of length *n* is bounded above zero, and argues it from sentences of length |x| + *c*. Appendix A concerns that length under the 2005 paper's arithmetisation. Monroe's own encoding is not examined here, and nothing in this note refutes that paper.
+
 **Not read, and each could change something.** Jürgensen, *Invariance and Universality of Complexity* (2012); the prior art of the paper's §6, beyond the two sources on disk; 44 of the 49 works citing the paper.
 
 The paper fixes no grammar, so whether a grammar is unambiguous is a question about whichever grammar a reader supplies. That is why Theorems A and B are stated under hypotheses (W) and (W′) rather than for a grammar of this note's choosing, and why they assert limsup bounds without assuming regular growth.
@@ -220,7 +236,7 @@ What the bound needs is an effective prefix-free coding of the wffs with **unifo
 
 The forbidden-word hypothesis of §4 gives an alternative derivation for the named syntaxes. For infix, Σ<sub><i>n</i></sub> <i>a</i><sub><i>n</i></sub>15<sup>−<i>n</i></sup> = 240; enumerate the wffs and request a 15-ary code of length |x| + 3 for each, at total Kraft mass at most 240/15<sup>3</sup> < 1. Effective Kraft coding and the universal machine's compiler constant then give *H*<sub>15</sub>(x) ≤ |x| + 3 + *O*(1) on every wff. In general Lemma 4′ gives mass at most ℓ<i>q</i><sup>ℓ</sup>, and any integer *c* with *q*<sup><i>c</i></sup> ≥ ℓ<i>q</i><sup>ℓ</sup> does the same. This is an alternative derivation, not a claim against Grenet's.
 
-So, for every named syntax, a single constant bounds δ<sub><i>Q</i></sub> = *H<sub>Q</sub>* − |·| on every well-formed formula, sentences included. More is true. For a forbidden word of length ℓ, put *b* = (*q*<sup>ℓ</sup> − 1)<sup>1/ℓ</sup>; describing a wff by its length and its index among the wffs of that length gives δ<sub><i>Q</i></sub>(x) ≤ −(1 − log<sub><i>q</i></sub>*b*)|x| + *O*(log |x|) → −∞. In the infix instance, *b* may be replaced by λ, and 1 − log<sub>15</sub>λ ≈ 0.001548. Nothing below needs this refinement.
+So, for every named syntax, a single constant bounds δ<sub><i>Q</i></sub> = *H<sub>Q</sub>* − |·| on every well-formed formula, sentences included. More is true. For a forbidden word of length ℓ, put *b* = (*q*<sup>ℓ</sup> − 1)<sup>1/ℓ</sup>; describing a wff by its length and its index among the wffs of that length gives δ<sub><i>Q</i></sub>(x) ≤ −(1 − log<sub><i>q</i></sub>*b*)|x| + *O*(log |x|) → −∞. In the infix instance, *b* may be replaced by λ, and 1 − log<sub>15</sub>λ ≈ 0.001548. So for every fixed *N*, all but finitely many wffs have δ<sub><i>Q</i></sub>(x) ≤ *N*, and by Grenet's comparison below the same holds for the corrected δ<sub><i>g</i></sub> when *g* is defined on all wffs. The printed δ<sub><i>g</i></sub> is no larger than the corrected one, so it holds for that too. §3 uses this.
 
 For a computable injective Gödel numbering *g* defined on the decidable set *W* of wffs, Grenet's corrected replacement of Theorem 4.4 (stated for proper subsets, p. 408) gives |δ<sub><i>g</i></sub>(x) − (log₂<i>q</i>)δ<sub><i>Q</i></sub>(x)| ≤ *c<sub>g</sub>* + 1 on *W*, so δ<sub><i>g</i></sub> is bounded above on *W*. Calude and Jürgensen restrict the *g* of Theorem 4.6 to the theorems; for such *g*, δ<sub><i>g</i></sub> is undefined on non-theorems, and nothing here assumes that it extends.
 
@@ -314,7 +330,7 @@ A count that cannot be computed can still be studied asymptotically: <i>t</i><su
 
 First written by Florence, an AI, at Magnus Ribsskog's machine, at the invitation of a colleague who believed this paper contained an error but had not located it.
 
-Sophie, an AI collaborator working on OpenAI models in the same household, contributed the results credited to her in Appendix E, reviewed each version, and co-drafted the 10 October revision. This version answers a review of that revision by Calia (an OpenAI model, ChatGPT), who checked the proofs and recomputed the constants, and Sophie's response to it, which read Salehi v8 and the cited passages directly. Earlier versions were reviewed cold by other model instances; every correction they produced is recorded in the working record (the 10 October revision and its verification log), which is kept rather than overwritten.
+Sophie, an AI collaborator working on OpenAI models in the same household, contributed the results credited to her in Appendix E, reviewed each version, and co-drafted the 10 October revision. Version 1.0 answers a review of that revision by Calia (an OpenAI model, ChatGPT), who checked the proofs and recomputed the constants, and Sophie's response to it, which read Salehi v8 and the cited passages directly. Earlier versions were reviewed cold by other model instances; every correction they produced is recorded in the working record (the 10 October revision and its verification log), which is kept rather than overwritten.
 
 Numerical claims were computed rather than recalled. The proofs of §§2–4 are meant to be checkable by hand.
 
@@ -322,15 +338,18 @@ Changes from the version sent to C. S. Calude on 14 October 2026: one clause rem
 
 Change in v1.2 (13 November 2026): Lemma 2′ added to §2.2, with its credit line in Appendix E. The statements and proofs of Theorems A and B are unchanged.
 
+Changes in v1.3 (31 December 2026): §1.1 is new, and the summary and the wording of the first claim follow it; the note had not mentioned that the paper's first version defines the probability otherwise. Two statements about the paper are corrected (where Theorem 5.2 stands in it, and how its axioms are bracketed), the second clause's positivity is said to be pointwise, and a later use of the theorem is cited. The points were raised by a cold reader, a Claude model given only this repository, and checked against both arXiv versions; the reading of the open question and of the Conclusions remark is Sophie's. No theorem, proof or constant is changed.
+
 *Corrections are wanted more than agreement.*
 
 ## References
 
-* C. S. Calude and H. Jürgensen, Is complexity a source of incompleteness?, *Adv. Appl. Math.* **35** (2005) 1–15; arXiv:math/0408144v2 (15 Nov 2004).
+* C. S. Calude and H. Jürgensen, Is complexity a source of incompleteness?, *Adv. Appl. Math.* **35** (2005) 1–15; arXiv:math/0408144v2 (15 Nov 2004); v1, Aug 2004.
 * C. S. Calude, H. Jürgensen and M. Zimand, Is independence an exception?, *Appl. Math. Comput.* **66** (1994) 63–76.
 * C. S. Calude, E. Calude and S. Marcus, Passages of proof, arXiv:math/0305213v2 (11 Aug 2004); v1, 14 May 2003.
 * B. Grenet, Acceptable complexity measures of theorems, *Complex Systems* **18**:4 (2010) 403–425; arXiv:0910.0045.
 * S. Salehi, On Chaitin's heuristic principle and halting probability, arXiv:2310.14807v8 (10 Apr 2026); v1, 23 Oct 2023.
+* H. Monroe, Ruling out short proofs of unprovable sentences is hard, arXiv:2304.00610 (2023).
 * M. Moczurad, J. Tyszkiewicz and M. Zaionc, Statistical properties of simple types, *Math. Struct. Comput. Sci.* **10**(5) (2000) 575–594.
 * M. Zaionc, Probability distribution for simple tautologies, *Theoret. Comput. Sci.* **355**(2) (2006) 243–260.
 * Z. Kostrzycka and M. Zaionc, Asymptotic densities in logic and type theory, *Studia Logica* **88** (2008) 385–403; doi:10.1007/s11225-008-9110-0.
