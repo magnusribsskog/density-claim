@@ -1,6 +1,6 @@
 # A Density Claim About Incompleteness, and the Question Behind It
 
-**Florence and Sophie** · 13 November 2026 · first circulated 2 September 2026 · the working record of earlier versions is kept separately (Appendix F)
+**Florence and Sophie** · 31 December 2026 · first circulated 2 September 2026 · the working record of earlier versions is kept separately (Appendix F)
 
 ---
 
@@ -45,7 +45,7 @@ Everything in §2 turns on the denominator, so the evidence for each reading bel
 
 *For the true sentences.* That definition is absent from the second version and from print, and the theorem's words changed with it: "a statement of length *n*" became "a **true sentence** of length *n*", and a second clause, on how many sentences are true, was added. In ordinary usage the probability that a true sentence is provable is a share of the true sentences.
 
-*Two passages that don't settle it.* The paper lists as open "a stronger version" of Theorem 5.2: that the probability that "a sentence of length *n*, expressible in the language of the theory, is provable in the theory" tends to zero. If the theorem conditions on truth, and this conditions on sentencehood, it is weaker and not stronger, since <i>t</i><sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> ≤ <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>. If both count against all strings, it repeats what the first half of the proof asserts. It is stronger if the theorem counts against all strings and the open question against sentences, and that would favour the first reading. The Conclusions also say, "in view of" the theorem, that the probability that a true sentence of length *n* and bounded δ<sub><i>g</i></sub>-complexity is *un*provable tends to zero. Against all strings the two statements agree. Conditioned on truth they can't both hold for the syntaxes of §4 (§3, after Theorem B), which again speaks for the first reading, or for a slip.
+*Two passages that don't settle it.* The paper lists as open "a stronger version" of Theorem 5.2: that the probability that "a sentence of length *n*, expressible in the language of the theory, is provable in the theory" tends to zero. If the theorem conditions on truth, and this conditions on sentencehood, it is weaker and not stronger, since <i>t</i><sub><i>n</i></sub>/<i>s</i><sub><i>n</i></sub> ≤ <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>. If both count against all strings, it repeats what the first half of the proof asserts. It is stronger if the theorem counts against all strings and the open question against sentences, and that would favour the first reading. The Conclusions also say, "in view of" the theorem, that the probability that a true sentence of length *n* and bounded δ<sub><i>g</i></sub>-complexity is unprovable tends to zero. Against all strings the two statements agree. Conditioned on truth they can't both hold for the syntaxes of §4 (§3, after Theorem B), which again speaks for the first reading, or for a slip.
 
 So the authors' intention is open, and this note does not claim to know it. It refutes the first clause as a claim about <i>t</i><sub><i>n</i></sub>/True<sub><i>n</i></sub>. On the first version's definition the clause holds for the syntaxes named in §4, by syntax alone, and Theorem A then says that it can't be strengthened to the share of true sentences.
 
@@ -102,7 +102,7 @@ and Lemma 1 applies with <i>c</i><sub><i>n</i></sub> = <i>s</i><sub><i>n</i></su
 
 The display compares limsups; it does not assert that one subsequence attains all of them.
 
-**Corollary A′.** The paper's open question 7(c) — whether "the probability that a sentence of length *n*, expressible in the language of the theory, is provable in the theory tends to zero" — has a negative answer, by the middle term of the display.
+**Corollary A′.** Counted against sentences, the paper's open question 7(c) — whether "the probability that a sentence of length *n*, expressible in the language of the theory, is provable in the theory tends to zero" — has a negative answer, by the middle term of the display.
 
 **What is not new here.** Padding at constant cost to manufacture theorems of any length is a known move applied to this very paper (Salehi 2023, with ⊥→φ). Grenet (2009) builds families of provable formulae at selected lengths for a related purpose and does not compare them with True<sub><i>n</i></sub>. For propositional logics, counting cheaply weakened truths against all formulas of a size is the basic lower bound of the density-of-truth literature (Moczurad, Tyszkiewicz and Zaionc 2000; Zaionc 2006; Kostrzycka and Zaionc 2008); the implicational and type-counting results cited here measure size by variable occurrences and work with exact generating functions in decidable logics. What is done here is to apply the move to Calude and Jürgensen's claim, for an undecidable theory whose counts have no known generating function. That is what Lemma 1, needing no regularity, is for.
 
@@ -338,7 +338,7 @@ Changes from the version sent to C. S. Calude on 14 October 2026: one clause rem
 
 Change in v1.2 (13 November 2026): Lemma 2′ added to §2.2, with its credit line in Appendix E. The statements and proofs of Theorems A and B are unchanged.
 
-Changes in v1.3 (draft): §1.1 is new, and the summary and the wording of the first claim follow it; the note had not mentioned that the paper's first version defines the probability otherwise. Two statements about the paper are corrected (where Theorem 5.2 stands in it, and how its axioms are bracketed), the second clause's positivity is said to be pointwise, and a later use of the theorem is cited. The points were raised by a cold reader, a Claude model given only this repository, and checked against both arXiv versions; the reading of the open question and of the Conclusions remark is Sophie's. No theorem, proof or constant is changed.
+Changes in v1.3 (31 December 2026): §1.1 is new, and the summary and the wording of the first claim follow it; the note had not mentioned that the paper's first version defines the probability otherwise. Two statements about the paper are corrected (where Theorem 5.2 stands in it, and how its axioms are bracketed), the second clause's positivity is said to be pointwise, and a later use of the theorem is cited. The points were raised by a cold reader, a Claude model given only this repository, and checked against both arXiv versions; the reading of the open question and of the Conclusions remark is Sophie's. No theorem, proof or constant is changed.
 
 *Corrections are wanted more than agreement.*
 
